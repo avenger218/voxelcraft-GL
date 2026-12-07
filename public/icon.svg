@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#09090b"/>
+  <!-- Top Grass Face -->
+  <polygon points="256,88 408,168 256,248 104,168" fill="#52b346"/>
+  <!-- Left Dirt/Grass Side -->
+  <polygon points="104,168 256,248 256,424 104,344" fill="#8b5d3b"/>
+  <polygon points="104,168 256,248 256,282 104,202" fill="#46993b"/>
+  <!-- Right Dirt/Grass Side -->
+  <polygon points="256,248 408,168 408,344 256,424" fill="#6b452a"/>
+  <polygon points="256,248 408,168 408,202 256,282" fill="#3a8030"/>
+</svg>

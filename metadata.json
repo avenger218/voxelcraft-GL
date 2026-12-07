@@ -1,0 +1,6 @@
+{
+  "name": "VoxelCraft GL",
+  "description": "Smooth OpenGL / WebGL2 voxel terrain engine with greedy face culling, per-vertex ambient occlusion, DDA raycast block interaction, and a companion C++17 OpenGL 3.3 Core codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
